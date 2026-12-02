@@ -1,4 +1,4 @@
-## Hola soy Aitor 👋
+# Hola soy Aitor 👋
 
 Soy técnico especialista enfocado en en aprender más lenguajes de programación que sean capaces de abarcar las locuras que tengo de ideas, aprendiendo todos los días sobre todo lo que me cae entre las manos, hago backend /frontend / especialista en análisis de bases de datos con naturaleza SQL. Actualmente trabajo en varios proyectos personales, en entorno de escritorio como en internet, con posibilidad de una extranet.
 
@@ -6,14 +6,6 @@ Soy técnico especialista enfocado en en aprender más lenguajes de programació
 - **[Proyecto 1] Redbinca** — Portal estático con animaciones pseudodinámicas, con marcas de tiempo y alguna curiosidad más.
 - **[Proyecto 2] Simace** — Incorporación y analisis de los datos analógicos, creación de fichas, formularios.
 - **[Proyecto 2] Arquitectos Mauricio** - Incorporación de pasarela a nube privada para proyectos.
-
-### Tecnologias
-- ![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=HTML5)
-- ![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=CSS3&logoColor=1572B6)
-- ![SQL](https://img.shields.io/badge/-MySQL-333333?style=flat&logo=MySQL)
-- ![PHP](https://img.shields.io/badge/-PHP-333333?style=flat&logo=PHP)
-- ![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=Python)
-- ![Apache](https://img.shields.io/badge/-Apache-333333?style=flat&logo=Apache) 
 
 ### Plataformas
 <p align="center">
