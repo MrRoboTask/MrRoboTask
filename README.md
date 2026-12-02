@@ -10,7 +10,24 @@ Soy técnico especialista enfocado en en aprender más lenguajes de programació
 ### Tecnologias
 - ![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=HTML5)
 - ![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=CSS3&logoColor=1572B6)
-- ![SQL](https://img.shields.io/badge/-SQL-333333?style=flat&logo=SQL)
+- ![SQL](https://img.shields.io/badge/-MySQL-333333?style=flat&logo=MySQL)
+- ![PHP](https://img.shields.io/badge/-PHP-333333?style=flat&logo=PHP)
+- ![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=Python)
+- ![Apache](https://img.shields.io/badge/-Apache-333333?style=flat&logo=Apache) 
+
+### Plataformas
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=eclipse,gitlab,git,github,wordpress,mysql,vscode,sublime,ae,ai,ps,pr,autocad,blender,perline=14" />
+  </a>
+</p>
+
+### Lenguajes
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,php,js,css,bootstrap,c,cpp,py,&perline=14" />
+  </a>
+</p>
 
 ### Contacto
 <a href="https://www.linkedin.com"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-MrRobot%20-blue?style=flat-square&logo=linkedin"></a>
