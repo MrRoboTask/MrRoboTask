@@ -4,7 +4,7 @@ Soy técnico especialista enfocado en en aprender más lenguajes de programació
 
 ### Proyectos destacados
 - **[Proyecto 1] Redbinca** — Portal estático con animaciones pseudodinámicas, con marcas de tiempo y alguna curiosidad más.
-- **[Proyecto 2] Simace** — Incorporación y analisis de los datos analógicos, creación de fichas, formularios.
+- **[Proyecto 2] Modas Atuña** — Incorporación y analisis de los datos analógicos, creación de fichas, formularios.
 - **[Proyecto 2] Arquitectos Mauricio** - Incorporación de pasarela a nube privada para proyectos.
 
 ### Plataformas
@@ -28,6 +28,7 @@ Soy técnico especialista enfocado en en aprender más lenguajes de programació
 <a href=""><img alt="Email" src="https://img.shields.io/badge/Gmail-MrRoboTask@example.com-blue?style=flat-square&logo=gmail"></a>  
 
 
+##### ÚLTIMA ACTUALIZACIÓN 02/12/2026
 <!--
 **MrRoboTask/MrRoboTask** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
